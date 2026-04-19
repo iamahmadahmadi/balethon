@@ -1,0 +1,26 @@
+app = "REPLACE_WITH_YOUR_APP_NAME"
+primary_region = "ams"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  DB_PATH = "/data/bale_mirror.db"
+  DOWNLOAD_DIR = "/data/downloads"
+  CONCURRENCY = "2"
+  STATUS_LIMIT = "6"
+  DAILY_FREE_LIMIT = "3"
+  MAX_SEND_MB = "200"
+  BOT_USERNAME = "DownloadITBot"
+
+[mounts]
+  source = "data"
+  destination = "/data"
+
+[[vm]]
+  memory = "1gb"
+  cpu_kind = "shared"
+  cpus = 1
+
+[experimental]
+  auto_rollback = true

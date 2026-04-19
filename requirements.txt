@@ -1,0 +1,4 @@
+aiohttp
+aiosqlite
+Balethon
+yt-dlp
